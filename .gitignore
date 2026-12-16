@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 data/**/audio.*
+
+# Market data from Yahoo stays local
+data/
